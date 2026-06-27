@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saboreie o melhor açaí cremoso de Tremembé na Casa do Açaí. Ingredientes premium, combinados perfeitas e delivery rápido no Centro de Tremembé - SP.">
+    <meta name="keywords" content="Açaiteria em Tremembé, Melhor Açaí de Tremembé, Açaí Cremoso, Delivery de Açaí, Açaí com Frutas, Açaí Premium, Casa do Açaí, Açaí no Centro de Tremembé">
+    <title>Casa do Açaí | O Melhor e Mais Cremoso Açaí de Tremembé</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Mulish:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- CONFIGURAÇÕES GERAIS E PALETA DE CORES --- */
+        :root {
+            --azul-noite: #111844;
+            --azul-acinzentado: #7288AE;
+            --bege-claro: #F3E4C9;
+            --branco: #FFFFFF;
+            --cinza-claro: #F8F9FA;
+            --verde-whatsapp: #25D366;
+            --font-titulos: 'Fjalla One', sans-serif;
+            --font-textos: 'Mulish', sans-serif;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-textos);
+            background-color: var(--branco);
+            color: var(--azul-noite);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-titulos);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* --- ANIMAÇÕES --- */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @keyframes pulse-premium {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(243, 228, 201, 0.5); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(243, 228, 201, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(243, 228, 201, 0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* --- BOTÕES --- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            font-family: var(--font-textos);
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--azul-noite);
+            color: var(--bege-claro);
+            box-shadow: 0 4px 15px rgba(17, 24, 68, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--azul-acinzentado);
+            color: var(--branco);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(114, 136, 174, 0.4);
+        }
+
+        .btn-accent {
+            background-color: var(--bege-claro);
+            color: var(--azul-noite);
+            box-shadow: 0 4px 15px rgba(243, 228, 201, 0.3);
+        }
+
+        .btn-accent:hover {
+            background-color: var(--branco);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.5);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--branco);
+            border: 2px solid var(--branco);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--branco);
+            color: var(--azul-noite);
+            transform: translateY(-3px);
+        }
+
+        /* --- HEADER FIXO (STICKY) --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(114, 136, 174, 0.15);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(17, 24, 68, 0.08);
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        header.scrolled .header-container {
+            padding: 12px 0;
+        }
+
+        .logo {
+            font-family: var(--font-titulos);
+            font-size: 1.6rem;
+            color: var(--azul-noite);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo i {
+            color: var(--azul-acinzentado);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--azul-noite);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--azul-acinzentado);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-cta .btn {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--azul-noite);
+            cursor: pointer;
+        }
+
+        /* --- CARRINHO DE COMPRAS UI --- */
+        .cart-icon-container {
+            position: relative;
+            cursor: pointer;
+            font-size: 1.4rem;
+            color: var(--azul-noite);
+            transition: var(--transition);
+        }
+
+        .cart-icon-container:hover {
+            color: var(--azul-acinzentado);
+            transform: scale(1.1);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -10px;
+            background-color: var(--azul-noite);
+            color: var(--bege-claro);
+            font-size: 0.7rem;
+            font-weight: bold;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-textos);
+        }
+
+        .cart-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(17, 24, 68, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .cart-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .cart-panel {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 420px;
+            height: 100vh;
+            background: var(--branco);
+            z-index: 1002;
+            box-shadow: -5px 0 30px rgba(17, 24, 68, 0.15);
+            transition: right 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-panel.active {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 25px;
+            border-bottom: 1px solid var(--cinza-claro);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--cinza-claro);
+        }
+
+        .cart-header h3 {
+            font-size: 1.4rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--azul-noite);
+            line-height: 1;
+            transition: var(--transition);
+        }
+
+        .close-cart:hover {
+            color: #FF4A4A;
+            transform: rotate(90deg);
+        }
+
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .cart-empty-msg {
+            text-align: center;
+            color: var(--azul-acinzentado);
+            margin-top: 50px;
+            font-size: 1.1rem;
+        }
+
+        .cart-empty-msg i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            opacity: 0.3;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--cinza-claro);
+        }
+
+        .cart-item-info {
+            flex: 1;
+            padding-right: 15px;
+        }
+
+        .cart-item-info h4 {
+            font-size: 1.05rem;
+            margin-bottom: 5px;
+            font-family: var(--font-textos);
+            font-weight: 700;
+            text-transform: none;
+        }
+
+        .cart-item-info p {
+            color: var(--azul-acinzentado);
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--cinza-claro);
+            padding: 5px 8px;
+            border-radius: 50px;
+        }
+
+        .qty-btn {
+            background: var(--branco);
+            border: none;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+            color: var(--azul-noite);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .qty-btn:hover {
+            background: var(--azul-noite);
+            color: var(--branco);
+        }
+
+        .item-qty {
+            font-weight: 700;
+            font-size: 0.9rem;
+            min-width: 15px;
+            text-align: center;
+        }
+
+        .remove-item {
+            color: #FF4A4A;
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-size: 1.2rem;
+            margin-left: 5px;
+            transition: var(--transition);
+        }
+
+        .remove-item:hover {
+            transform: scale(1.2);
+        }
+
+        .cart-footer {
+            padding: 25px;
+            border-top: 1px solid rgba(114, 136, 174, 0.15);
+            background: var(--branco);
+            box-shadow: 0 -5px 20px rgba(17, 24, 68, 0.05);
+        }
+
+        .cart-total {
+            font-size: 1.4rem;
+            font-family: var(--font-titulos);
+            color: var(--azul-noite);
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        /* --- MODAL DE IMAGEM (LIGHTBOX) --- */
+        .image-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(17, 24, 68, 0.92);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(8px);
+            padding: 20px;
+        }
+
+        .image-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .image-modal-content {
+            position: relative;
+            max-width: 900px;
+            max-height: 90vh;
+            transform: scale(0.8);
+            transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .image-modal.active .image-modal-content {
+            transform: scale(1);
+        }
+
+        .image-modal-content img {
+            max-width: 100%;
+            max-height: 85vh;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            object-fit: contain;
+            display: block;
+        }
+
+        .close-modal-btn {
+            position: absolute;
+            top: -45px;
+            right: 0;
+            color: var(--branco);
+            font-size: 2.5rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            transition: var(--transition);
+            line-height: 1;
+        }
+
+        .close-modal-btn:hover {
+            color: #FF4A4A;
+            transform: scale(1.1);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            min-height: 70vh;
+            max-height: 680px;
+            display: flex;
+            align-items: center;
+            background-image: url('https://i.postimg.cc/MGYpQzSv/Chat-GPT-Image-6-de-jun-de-2026-12-19-17.png');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            padding-top: 140px;
+            padding-bottom: 80px;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(17, 24, 68, 0.85) 0%, rgba(17, 24, 68, 0.55) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--branco);
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: var(--branco);
+        }
+
+        .hero h1 span {
+            color: var(--bege-claro);
+            display: block;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            color: var(--cinza-claro);
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            color: var(--bege-claro);
+            font-size: 1.5rem;
+            animation: float 2s infinite ease-in-out;
+        }
+
+        /* --- SEÇÃO DIFERENCIAIS --- */
+        .section-header {
+            max-width: 600px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--azul-noite);
+            margin-bottom: 16px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--azul-acinzentado);
+            margin: 12px auto 0 auto;
+        }
+
+        .section-header p {
+            color: var(--azul-acinzentado);
+            font-size: 1.1rem;
+        }
+
+        .diferenciais-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .diferencial-card {
+            background-color: var(--cinza-claro);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(114, 136, 174, 0.1);
+        }
+
+        .diferencial-card:hover {
+            transform: translateY(-10px);
+            background-color: var(--branco);
+            box-shadow: 0 20px 40px rgba(17, 24, 68, 0.08);
+            border-color: var(--bege-claro);
+        }
+
+        .diferencial-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--azul-noite);
+            color: var(--bege-claro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 24px auto;
+            transition: var(--transition);
+        }
+
+        .diferencial-card:hover .diferencial-icon {
+            background-color: var(--azul-acinzentado);
+            color: var(--branco);
+            transform: rotateY(180deg);
+        }
+
+        .diferencial-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 14px;
+            color: var(--azul-noite);
+        }
+
+        .diferencial-card p {
+            font-size: 0.95rem;
+            color: var(--azul-acinzentado);
+        }
+
+        /* --- SEÇÃO CARDÁPIO — VISUAL PREMIUM POSTER --- */
+        .bg-light {
+            background-color: var(--cinza-claro);
+        }
+
+        .cardapio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        /* Card principal com fundo escuro estilo poster */
+        .cardapio-item {
+            border-radius: 28px;
+            overflow: hidden;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+            background: linear-gradient(160deg, #3b0a45 0%, #1a0730 40%, #0d0520 100%);
+            box-shadow: 0 16px 40px rgba(30, 0, 60, 0.35);
+            border: 1px solid rgba(255,255,255,0.07);
+        }
+
+        .cardapio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 28px 60px rgba(30, 0, 60, 0.5);
+        }
+
+        /* Área da imagem */
+        .cardapio-img {
+            position: relative;
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            background-color: #1a0730;
+            cursor: pointer;
+        }
+
+        .cardapio-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: var(--transition);
+        }
+
+        .cardapio-item:hover .cardapio-img img {
+            transform: scale(1.06);
+        }
+
+        /* Gradiente que funde a foto com o fundo do card */
+        .cardapio-img::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(to bottom, transparent, #1a0730);
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        /* Ícone de lupa ao hover */
+        .cardapio-img::after {
+            content: '\f00e';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.5);
+            background-color: rgba(255,255,255,0.15);
+            backdrop-filter: blur(6px);
+            color: #fff;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            opacity: 0;
+            transition: var(--transition);
+            pointer-events: none;
+            z-index: 4;
+        }
+
+        .cardapio-img:hover::after {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        /* Badge de categoria — pill dourado */
+        .cardapio-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: linear-gradient(135deg, #f5c842, #e0a800);
+            color: #1a0730;
+            padding: 5px 14px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            z-index: 3;
+            box-shadow: 0 3px 12px rgba(245,200,66,0.4);
+        }
+
+        /* Área de informações — dentro do card escuro */
+        .cardapio-info {
+            padding: 20px 22px 22px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        /* Nome do produto — branco grande */
+        .cardapio-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Descrição curta — cinza suave */
+        .cardapio-info p {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.55);
+            margin-bottom: 18px;
+            flex-grow: 1;
+            line-height: 1.5;
+        }
+
+        /* Atributos — ícones pequenos em linha */
+        .cardapio-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+
+        .cardapio-tag {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50px;
+            padding: 4px 10px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.75);
+            white-space: nowrap;
+        }
+
+        .cardapio-tag i {
+            font-size: 0.68rem;
+            color: #f5c842;
+        }
+
+        /* Rodapé do card */
+        .cardapio-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 16px;
+            margin-top: auto;
+        }
+
+        /* Preço — destaque dourado */
+        .cardapio-price {
+            font-family: var(--font-titulos);
+            font-size: 1.9rem;
+            color: #f5c842;
+            line-height: 1;
+            text-shadow: 0 0 20px rgba(245,200,66,0.3);
+        }
+
+        .cardapio-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .cardapio-actions .btn {
+            padding: 10px 14px;
+            font-size: 0.75rem;
+            border-radius: 12px;
+            letter-spacing: 0px;
+            white-space: nowrap;
+        }
+
+        .btn-add-cart {
+            background-color: rgba(255,255,255,0.1);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: none;
+        }
+
+        .btn-add-cart:hover {
+            background-color: rgba(255,255,255,0.2);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .btn-buy-now {
+            background: linear-gradient(135deg, #25D366, #1aaa52);
+            color: var(--branco);
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-buy-now:hover {
+            background: linear-gradient(135deg, #20ba5a, #168a42);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+        }
+
+        /* --- SEÇÃO MONTE DO SEU JEITO --- */
+        .etapas-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            position: relative;
+        }
+
+        .etapa-card {
+            background-color: var(--branco);
+            padding: 40px 30px;
+            border-radius: 20px;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(17, 24, 68, 0.04);
+            border-top: 4px solid var(--azul-noite);
+            transition: var(--transition);
+        }
+
+        .etapa-card:hover {
+            border-top-color: var(--azul-acinzentado);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 45px rgba(17, 24, 68, 0.08);
+        }
+
+        .etapa-num {
+            font-family: var(--font-titulos);
+            font-size: 4rem;
+            color: rgba(114, 136, 174, 0.15);
+            line-height: 1;
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            transition: var(--transition);
+        }
+
+        .etapa-card:hover .etapa-num {
+            color: rgba(243, 228, 201, 0.6);
+            transform: scale(1.1);
+        }
+
+        .etapa-card h3 {
+            font-size: 1.3rem;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            color: var(--azul-noite);
+            position: relative;
+            z-index: 2;
+        }
+
+        .etapa-card p {
+            font-size: 0.95rem;
+            color: var(--azul-acinzentado);
+            position: relative;
+            z-index: 2;
+        }
+
+        /* --- SEÇÃO SOBRE --- */
+        .sobre-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .sobre-content h2 {
+            text-align: left;
+        }
+
+        .sobre-content p {
+            font-size: 1.05rem;
+            color: var(--azul-acinzentado);
+            margin-bottom: 24px;
+            text-align: justify;
+        }
+
+        .sobre-highlights {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-top: 35px;
+        }
+
+        .highlight-item i {
+            color: var(--azul-noite);
+            font-size: 1.2rem;
+            margin-top: 4px;
+        }
+
+        .highlight-item h4 {
+            font-size: 1.1rem;
+            color: var(--azul-noite);
+            margin-bottom: 4px;
+        }
+
+        .highlight-item p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        .sobre-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            height: 500px;
+        }
+
+        .sobre-img-large {
+            grid-row: span 2;
+            border-radius: 24px;
+            overflow: hidden;
+            height: 100%;
+            box-shadow: 0 15px 35px rgba(17, 24, 68, 0.1);
+        }
+
+        .sobre-img-small {
+            border-radius: 24px;
+            overflow: hidden;
+            height: 240px;
+            box-shadow: 0 15px 35px rgba(17, 24, 68, 0.1);
+        }
+
+        .sobre-images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: var(--transition);
+        }
+
+        .sobre-images img:hover {
+            transform: scale(1.04);
+        }
+
+        /* --- SEÇÃO DEPOIMENTOS --- */
+        .depoimentos-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .depoimento-card {
+            background-color: var(--branco);
+            padding: 35px 25px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(17, 24, 68, 0.03);
+            border: 1px solid rgba(114, 136, 174, 0.08);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .depoimento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(17, 24, 68, 0.08);
+        }
+
+        .client-header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 18px;
+            width: 100%;
+        }
+
+        .quote-icon {
+            color: rgba(114, 136, 174, 0.2);
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .client-info-box {
+            width: 100%;
+        }
+
+        .client-info-box h4 {
+            font-family: var(--font-titulos);
+            font-weight: 400;
+            font-size: 1.15rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 6px 14px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+
+        .name-mariana { background-color: #FFE2E2; color: #FF4A4A; border-left: 4px solid #FF4A4A; }
+        .name-carlos { background-color: #E2F5E9; color: #10B981; box-shadow: inset 0 -2px 0 #10B981; }
+        .name-beatriz { background-color: #FFF9E6; color: #D97706; border: 1px dashed #D97706; }
+        .name-ricardo { background-color: #E6F7FF; color: #0091FF; border-radius: 20px !important; }
+
+        .stars {
+            color: #FFC107;
+            font-size: 0.8rem;
+        }
+
+        .depoimento-card p {
+            font-size: 0.95rem;
+            color: var(--azul-acinzentado);
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            background-color: #0c1030;
+            color: var(--branco);
+            padding: 60px 0 30px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.6rem;
+            color: var(--branco);
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: var(--azul-acinzentado);
+            font-size: 0.95rem;
+            max-width: 320px;
+        }
+
+        .footer-links h4, .footer-social h4 {
+            font-size: 1.1rem;
+            color: var(--bege-claro);
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul li a {
+            color: var(--azul-acinzentado);
+            font-size: 0.95rem;
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--branco);
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.05);
+            color: var(--branco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--bege-claro);
+            color: var(--azul-noite);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--azul-acinzentado);
+        }
+
+        /* --- RESPONSIVIDADE --- */
+        @media (max-width: 1024px) {
+            html { font-size: 15px; }
+            .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+            .cardapio-grid { grid-template-columns: repeat(2, 1fr); }
+            .etapas-grid { grid-template-columns: repeat(2, 1fr); }
+            .depoimentos-grid { grid-template-columns: repeat(2, 1fr); }
+            .sobre-wrapper { grid-template-columns: 1fr; gap: 40px; }
+            .sobre-images { height: auto; grid-template-columns: 1fr 1fr; }
+            .sobre-img-large { grid-row: span 1; height: 320px; }
+            .sobre-img-small { height: 150px; }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--branco);
+                flex-direction: column;
+                padding: 30px 24px;
+                gap: 20px;
+                box-shadow: 0 15px 30px rgba(17, 24, 68, 0.1);
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(-10px);
+                transition: var(--transition);
+            }
+            .nav-menu.active {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+            .header-cta { display: none; }
+            .cardapio-footer { flex-direction: column; gap: 14px; align-items: flex-start; }
+            
+            /* Ajustes finos do banner em telas mobile */
+            .hero {
+                min-height: auto;
+                padding-top: 130px;
+                padding-bottom: 60px;
+            }
+            .hero h1 { font-size: 2.6rem; }
+            .hero p { font-size: 1.1rem; margin-bottom: 30px; }
+            .hero-buttons { flex-direction: column; gap: 14px; }
+            
+            .diferenciais-grid, .cardapio-grid, .etapas-grid, .depoimentos-grid { grid-template-columns: 1fr; }
+            .sobre-images { grid-template-columns: 1fr; height: auto; }
+            .sobre-img-large, .sobre-img-small { height: 260px; grid-row: span 1; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+            .footer-bottom { flex-direction: column; gap: 14px; text-align: center; }
+            .close-modal-btn { top: -40px; right: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <i class="fas fa-ice-cream"></i> CASA DO AÇAÍ
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <div class="header-cta">
+                    <a href="#cardapio" class="btn btn-primary">Fazer Pedido</a>
+                </div>
+                <div class="cart-icon-container" id="open-cart-btn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count-badge">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Seu Pedido</h3>
+            <button class="close-cart" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <div class="cart-empty-msg">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Seu carrinho está vazio.</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; padding: 18px;" onclick="finalizarCompraWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido
+            </button>
+        </div>
+    </div>
+
+    <div class="image-modal" id="imageModal">
+        <div class="image-modal-content">
+            <button class="close-modal-btn" id="closeModalBtn" aria-label="Fechar">&times;</button>
+            <img src="" alt="Produto em Destaque" id="modalImage">
+        </div>
+    </div>
+
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container text-center">
+            <div class="hero-content">
+                <h1 class="fade-up">O Açaí Mais Cremoso <span>de Tremembé</span></h1>
+                <p class="fade-up">Combinações irresistíveis, ingredientes selecionados e o sabor premium que conquista corações todos os dias. Peça agora o seu delivery de açaí no Centro de Tremembé!</p>
+                <div class="hero-buttons fade-up">
+                    <a href="#cardapio" class="btn btn-accent"><i class="fas fa-utensils"></i> Escolher Meu Açaí</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Por que somos o melhor açaí?</h2>
+                <p>Muito além de uma açaiteria em Tremembé: criamos experiências inesquecíveis em forma de sabor e cremosidade absoluta.</p>
+            </div>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card fade-up">
+                    <div class="diferencial-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Ingredientes Selecionados</h3>
+                    <p>Frutas frescas colhidas e selecionadas diariamente para garantir o padrão premium que você merece.</p>
+                </div>
+                <div class="diferencial-card fade-up">
+                    <div class="diferencial-icon"><i class="fas fa-snowflake"></i></div>
+                    <h3>Açaí Extra Cremoso</h3>
+                    <p>Nossa receita exclusiva garante uma textura aveludada, sem cristais de gelo, incrivelmente pura.</p>
+                </div>
+                <div class="diferencial-card fade-up">
+                    <div class="diferencial-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Sistema eficiente de delivery de açaí que garante que seu pedido chegue impecável e super gelado.</p>
+                </div>
+                <div class="diferencial-card fade-up">
+                    <div class="diferencial-icon"><i class="fas fa-blender"></i></div>
+                    <h3>Monte do Seu Jeito</h3>
+                    <p>Liberdade total para combinar dezenas de toppings, caldas e complementos perfeitos na Casa do Açaí.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Nossos Mais Vendidos</h2>
+                <p>As criações mais amadas e desejadas de Tremembé prontas para surpreender seu paladar.</p>
+            </div>
+            <div class="cardapio-grid">
+
+                <!-- Produto 1 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://i.postimg.cc/h4TV3dcQ/acai-tradiconal-300ml.jpg" alt="Açaí Tradicional 300ml">
+                        <span class="cardapio-badge">Clássico</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí Tradicional 300ml</h3>
+                        <p>O clássico açaí cremoso batido com xarope de guaraná artesanal. Leve e refrescante na medida certa.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-leaf"></i> 100% Natural</span>
+                            <span class="cardapio-tag"><i class="fas fa-ban"></i> Sem Corantes</span>
+                            <span class="cardapio-tag"><i class="fas fa-bolt"></i> Energia</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod1">R$ 16,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod1')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod1" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://i.postimg.cc/T2JpDqTJ/Chat-GPT-Image-6-de-jun-de-2026-12-03-43.png" alt="Açaí Tradicional 500ml">
+                        <span class="cardapio-badge">Mais Pedido</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí Tradicional 500ml</h3>
+                        <p>O tamanho ideal para satisfazer sua vontade com a máxima cremosidade e textura impecável da nossa casa.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-leaf"></i> 100% Natural</span>
+                            <span class="cardapio-tag"><i class="fas fa-star"></i> Premium</span>
+                            <span class="cardapio-tag"><i class="fas fa-fire"></i> Mais Vendido</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod2">R$ 22,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod2')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod2" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://i.postimg.cc/76BdFW38/Chat-GPT-Image-6-de-jun-de-2026-12-08-38.png" alt="Açaí Premium 700ml">
+                        <span class="cardapio-badge">Premium</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí Premium 700ml</h3>
+                        <p>Para os verdadeiros amantes de açaí. Uma experiência completa, generosa e repleta de sabor irresistível.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-crown"></i> Premium</span>
+                            <span class="cardapio-tag"><i class="fas fa-leaf"></i> Natural</span>
+                            <span class="cardapio-tag"><i class="fas fa-ban"></i> Sem Conservantes</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod3">R$ 29,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod3')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod3" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80" alt="Açaí com Morango">
+                        <span class="cardapio-badge">Fresco</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí com Morango</h3>
+                        <p>Nosso açaí cremoso perfeitamente harmonizado com generosas fatias de morangos selecionados frescos.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-apple-alt"></i> Fruta Fresca</span>
+                            <span class="cardapio-tag"><i class="fas fa-leaf"></i> Natural</span>
+                            <span class="cardapio-tag"><i class="fas fa-heart"></i> Saudável</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod4">R$ 24,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod4')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod4" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://i.postimg.cc/26wGMLNg/Chat-GPT-Image-6-de-jun-de-2026-12-27-09.png" alt="Açaí com Banana e Ninho">
+                        <span class="cardapio-badge">Queridinho</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí com Banana e Ninho</h3>
+                        <p>Uma combinação irresistível de fatias de banana doce com camadas caprichadas de Leite Ninho original.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-apple-alt"></i> Banana</span>
+                            <span class="cardapio-tag"><i class="fas fa-star"></i> Leite Ninho</span>
+                            <span class="cardapio-tag"><i class="fas fa-bolt"></i> Energia</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod5">R$ 25,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod5')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod5" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="cardapio-item fade-up">
+                    <div class="cardapio-img">
+                        <img src="https://i.postimg.cc/LsqMHR8Q/Chat-GPT-Image-6-de-jun-de-2026-12-23-15.png" alt="Açaí Especial da Casa">
+                        <span class="cardapio-badge">Explosão de Sabor</span>
+                    </div>
+                    <div class="cardapio-info">
+                        <h3>Açaí Especial da Casa</h3>
+                        <p>O mestre dos pedidos! Açaí premium com morango, banana, leite ninho, Nutella pura e leite condensado.</p>
+                        <div class="cardapio-tags">
+                            <span class="cardapio-tag"><i class="fas fa-crown"></i> Especial</span>
+                            <span class="cardapio-tag"><i class="fas fa-fire"></i> Nutella</span>
+                            <span class="cardapio-tag"><i class="fas fa-star"></i> Premium</span>
+                        </div>
+                        <div class="cardapio-footer">
+                            <div class="cardapio-price" id="preco-prod6">R$ 32,90</div>
+                            <div class="cardapio-actions">
+                                <button class="btn btn-add-cart" onclick="adicionarItem('prod6')">
+                                    <i class="fas fa-cart-plus"></i> Adicionar
+                                </button>
+                                <a href="#" id="link-prod6" target="_blank" class="btn btn-buy-now">
+                                    <i class="fab fa-whatsapp"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Monte do Seu Jeito</h2>
+                <p>Crie a combinação perfeita para o seu desejo seguindo o nosso passo a passo premium.</p>
+            </div>
+            <div class="etapas-grid">
+                <div class="etapa-card fade-up">
+                    <span class="etapa-num">01</span>
+                    <h3>Escolha o Tamanho</h3>
+                    <p>Defina o tamanho ideal da sua felicidade entre as opções de 300ml, 500ml ou 700ml.</p>
+                </div>
+                <div class="etapa-card fade-up">
+                    <span class="etapa-num">02</span>
+                    <h3>Escolha as Frutas</h3>
+                    <p>Adicione morangos vermelhos brilhantes, bananas doces fatiadas, kiwi ou manga fresca.</p>
+                </div>
+                <div class="etapa-card fade-up">
+                    <span class="etapa-num">03</span>
+                    <h3>Adicione os Toppings</h3>
+                    <p>Leite Ninho, granola crocante, Ovomaltine, paçoca ou confetes para dar textura.</p>
+                </div>
+                <div class="etapa-card fade-up">
+                    <span class="etapa-num">04</span>
+                    <h3>Finalize com a Calda</h3>
+                    <p>Nutella legítima, leite condensado cremoso, mel puro ou calda artesanal de morango.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-padding bg-light">
+        <div class="container">
+            <div class="sobre-wrapper">
+                <div class="sobre-content fade-up">
+                    <div class="section-header" style="margin-bottom: 30px;">
+                        <h2 style="text-align: left;">Nossa História, Sua Experiência</h2>
+                    </div>
+                    <p>Fundada com o firme propósito de redefinir o conceito de açaiteria em Tremembé, a <strong>Casa do Açaí</strong> nasceu da paixão pelo verdadeiro sabor amazônico e pelo desejo de entregar um produto de altíssimo padrão.</p>
+                    <p>Nossa missão diária vai além de servir uma sobremesa gelada: nós unimos famílias, alegramos tardes de trabalho e proporcionamos momentos de puro prazer gastronômico através de um açaí extra cremoso de verdade. Cada detalhe, do atendimento acolhedor à escolha dos fornecedores de frutas, é feito pensando no seu sorriso.</p>
+                    <div class="sobre-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Qualidade Inegociável</h4>
+                                <p>Trabalhamos exclusivamente com polpa pura, sem corantes e sem aditivos artificiais.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Atendimento Especial</h4>
+                                <p>Sua satisfação é nossa prioridade máxima, seja no balcão ou no conforto do seu lar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-images fade-up">
+                    <div class="sobre-img-large">
+                        <img src="https://i.postimg.cc/T2JpDqTJ/Chat-GPT-Image-6-de-jun-de-2026-12-03-43.png" alt="Açaí 500ml Premium">
+                    </div>
+                    <div class="sobre-img-small">
+                        <img src="https://i.postimg.cc/76BdFW38/Chat-GPT-Image-6-de-jun-de-2026-12-08-38.png" alt="Açaí 700ml Premium">
+                    </div>
+                    <div class="sobre-img-small">
+                        <img src="https://i.postimg.cc/26wGMLNg/Chat-GPT-Image-6-de-jun-de-2026-12-27-09.png" alt="Açaí com Banana e Ninho Premium">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>CASA DO AÇAÍ</h3>
+                    <p>O melhor e mais cremoso açaí premium no Centro de Tremembé - SP. Sabor incomparável e dedicação em cada camada.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <div class="social-icons">
+                        <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Casa do Açaí - Todos os direitos reservados. Centro de Tremembé - SP.</p>
+                <p>Desenvolvido com foco em Performance e UX/UI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ==========================================================================
+           1. CONFIGURAÇÃO DE PRODUTOS E LINKS DE PAGAMENTO (MERCADO PAGO)
+           ========================================================================== */
+        const CONFIG = {
+            whatsapp: "5512988558202", // SEU NÚMERO DE WHATSAPP
+            
+            produtos: {
+                "prod1": { 
+                    nome: "Açaí Tradicional 300ml", 
+                    preco: 16.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-1" 
+                },
+                "prod2": { 
+                    nome: "Açaí Tradicional 500ml", 
+                    preco: 22.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-2" 
+                },
+                "prod3": { 
+                    nome: "Açaí Premium 700ml", 
+                    preco: 29.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-3" 
+                },
+                "prod4": { 
+                    nome: "Açaí com Morango", 
+                    preco: 24.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-4" 
+                },
+                "prod5": { 
+                    nome: "Açaí com Banana e Ninho", 
+                    preco: 25.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-5" 
+                },
+                "prod6": { 
+                    nome: "Açaí Especial da Casa", 
+                    preco: 32.90, 
+                    link: "COLE-O-LINK-DO-MERCADO-PAGO-AQUI-PRODUTO-6" 
+                }
+            }
+        };
+        /* ========================================================================== */
+
+        document.addEventListener('DOMContentLoaded', () => {
+            for (const id in CONFIG.produtos) {
+                const produto = CONFIG.produtos[id];
+                const precoElement = document.getElementById(`preco-${id}`);
+                const linkElement = document.getElementById(`link-${id}`);
+                
+                if (precoElement) {
+                    precoElement.innerText = `R$ ${produto.preco.toFixed(2).replace('.', ',')}`;
+                }
+                if (linkElement) {
+                    linkElement.href = produto.link;
+                }
+            }
+            renderizarCarrinho();
+        });
+
+        /* ==========================================================================
+           2. LÓGICA DO CARRINHO DE COMPRAS (LocalStorage)
+           ========================================================================== */
+        
+        let carrinho = JSON.parse(localStorage.getItem('acai_carrinho')) || [];
+
+        function salvarCarrinho() {
+            localStorage.setItem('acai_carrinho', JSON.stringify(carrinho));
+            renderizarCarrinho();
+        }
+
+        function adicionarItem(idProduto) {
+            const produto = CONFIG.produtos[idProduto];
+            if(!produto) return;
+
+            const itemExistente = carrinho.find(item => item.id === idProduto);
+            
+            if (itemExistente) {
+                itemExistente.quantidade += 1;
+            } else {
+                carrinho.push({
+                    id: idProduto,
+                    nome: produto.nome,
+                    preco: produto.preco,
+                    quantidade: 1
+                });
+            }
+            
+            salvarCarrinho();
+            abrirCarrinho(); 
+        }
+
+        function alterarQuantidade(idProduto, mudanca) {
+            const itemExistente = carrinho.find(item => item.id === idProduto);
+            if (itemExistente) {
+                itemExistente.quantidade += mudanca;
+                if (itemExistente.quantidade <= 0) {
+                    carrinho = carrinho.filter(item => item.id !== idProduto);
+                }
+                salvarCarrinho();
+            }
+        }
+
+        function removerItem(idProduto) {
+            carrinho = carrinho.filter(item => item.id !== idProduto);
+            salvarCarrinho();
+        }
+
+        function formatarMoeda(valor) {
+            return `R$ ${valor.toFixed(2).replace('.', ',')}`;
+        }
+
+        function renderizarCarrinho() {
+            const containerItems = document.getElementById('cart-items-container');
+            const totalPrecoEl = document.getElementById('cart-total-price');
+            const badgeCount = document.getElementById('cart-count-badge');
+            
+            containerItems.innerHTML = '';
+            let totalPedido = 0;
+            let totalItens = 0;
+
+            if (carrinho.length === 0) {
+                containerItems.innerHTML = `
+                    <div class="cart-empty-msg">
+                        <i class="fas fa-shopping-basket"></i>
+                        <p>Seu carrinho está vazio.</p>
+                    </div>
+                `;
+            } else {
+                carrinho.forEach(item => {
+                    totalPedido += item.preco * item.quantidade;
+                    totalItens += item.quantidade;
+                    
+                    containerItems.innerHTML += `
+                        <div class="cart-item">
+                            <div class="cart-item-info">
+                                <h4>${item.nome}</h4>
+                                <p>${formatarMoeda(item.preco * item.quantidade)}</p>
+                            </div>
+                            <div class="cart-item-controls">
+                                <button class="qty-btn" onclick="alterarQuantidade('${item.id}', -1)">-</button>
+                                <span class="item-qty">${item.quantidade}</span>
+                                <button class="qty-btn" onclick="alterarQuantidade('${item.id}', 1)">+</button>
+                            </div>
+                            <button class="remove-item" onclick="removerItem('${item.id}')" title="Remover item">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    `;
+                });
+            }
+
+            totalPrecoEl.innerText = formatarMoeda(totalPedido);
+            badgeCount.innerText = totalItens;
+        }
+
+        function finalizarCompraWhatsApp() {
+            if (carrinho.length === 0) {
+                alert("Seu carrinho está vazio. Adicione alguns itens antes de finalizar!");
+                return;
+            }
+
+            let total = 0;
+            let mensagem = "Olá! Gostaria de finalizar meu pedido:\n\n";
+
+            carrinho.forEach(item => {
+                const subtotal = item.quantidade * item.preco;
+                total += subtotal;
+                mensagem += `🛒 ${item.quantidade}x ${item.nome} - ${formatarMoeda(subtotal)}\n`;
+            });
+
+            mensagem += `\n*TOTAL: ${formatarMoeda(total)}*\n\n`;
+            mensagem += "Como podemos seguir com o pagamento e a entrega?";
+
+            const urlApp = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensagem)}`;
+            window.open(urlApp, '_blank');
+        }
+
+        /* ==========================================================================
+           3. INTERAÇÕES DE UI (Menu, Carrinho Lateral, Animações)
+           ========================================================================== */
+        
+        const cartPanel = document.getElementById('cart-panel');
+        const cartOverlay = document.getElementById('cart-overlay');
+        
+        function abrirCarrinho() {
+            cartPanel.classList.add('active');
+            cartOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; 
+        }
+
+        function fecharCarrinho() {
+            cartPanel.classList.remove('active');
+            cartOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.getElementById('open-cart-btn').addEventListener('click', abrirCarrinho);
+        document.getElementById('close-cart-btn').addEventListener('click', fecharCarrinho);
+        cartOverlay.addEventListener('click', fecharCarrinho);
+
+
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        const fadeUpElements = document.querySelectorAll('.fade-up');
+        const appearanceObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+
+        fadeUpElements.forEach(element => {
+            appearanceObserver.observe(element);
+        });
+
+        /* ==========================================================================
+           4. MODAL DE VISUALIZAÇÃO DE IMAGENS (LIGHTBOX)
+           ========================================================================== */
+        const imageModal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        
+        // Pega todas as áreas clicáveis de imagens de produtos
+        const productImagesContainers = document.querySelectorAll('.cardapio-img');
+
+        productImagesContainers.forEach(container => {
+            container.addEventListener('click', (e) => {
+                const img = container.querySelector('img');
+                if (img) {
+                    modalImage.src = img.src;
+                    imageModal.classList.add('active');
+                    document.body.style.overflow = 'hidden'; // Evita rolagem da página por trás
+                }
+            });
+        });
+
+        function closeImageModal() {
+            imageModal.classList.remove('active');
+            // Só volta a rolagem da página se o carrinho também não estiver aberto
+            if (!cartPanel.classList.contains('active')) {
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Fecha ao clicar no X
+        closeModalBtn.addEventListener('click', closeImageModal);
+        
+        // Fecha ao clicar fora da imagem (no fundo escuro)
+        imageModal.addEventListener('click', (e) => {
+            if (e.target === imageModal) {
+                closeImageModal();
+            }
+        });
+
+        // Adiciona atalho para fechar a foto com a tecla ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && imageModal.classList.contains('active')) {
+                closeImageModal();
+            }
+        });
+    </script>
+</body>
+</html>
